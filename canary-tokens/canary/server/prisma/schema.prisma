@@ -1,0 +1,40 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum AlertSeverity {
+  INFO
+  WARNING
+  CRITICAL
+}
+
+model Token {
+  id        String   @id @default(uuid())
+  name      String
+  kind      String
+  secret    String   @unique
+  active    Boolean  @default(true)
+  createdAt DateTime @default(now())
+  triggers  Alert[]
+}
+
+model Alert {
+  id        String        @id @default(uuid())
+  tokenId   String
+  token     Token         @relation(fields: [tokenId], references: [id], onDelete: Cascade)
+  severity  AlertSeverity @default(INFO)
+  title     String
+  description String?
+  source    String?
+  meta      String?
+  createdAt DateTime      @default(now())
+
+  @@index([tokenId])
+  @@index([createdAt])
+}
+

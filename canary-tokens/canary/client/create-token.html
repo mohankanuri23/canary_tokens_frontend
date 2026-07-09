@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create Token - Canary Tokens</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header id="topbar" class="topbar" aria-label="Top navigation"></header>
+
+      <main class="page">
+        <section id="hero" class="hero"></section>
+
+        <section class="container" aria-label="Create token">
+          <div class="card">
+            <div class="card__header">
+              <h3>
+                Select Token Type <span class="reqAsterisk" aria-hidden="true">*</span>
+              </h3>
+            </div>
+            <div style="padding:16px;">
+              <div id="tokenTypeGrid" class="tokenTypeGrid"></div>
+            </div>
+          </div>
+
+          <div style="height:14px;"></div>
+
+          <div class="card">
+            <div class="card__header">
+              <h3>Token Details</h3>
+            </div>
+            <div style="padding:16px;">
+              <form id="tokenDetailsForm"></form>
+              <p id="createTokenStatus" style="margin:12px 0 0;color:rgba(232,238,252,.72);font-size:13px;"></p>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <footer class="footer">
+      <div class="container footer__inner">Canary Tokens Demo</div>
+    </footer>
+
+    <script type="module" src="./assets/js/pages/create-token.js"></script>
+  </body>
+</html>
+

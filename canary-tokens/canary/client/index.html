@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Canary Tokens - Live Demonstration</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header id="topbar" class="topbar" aria-label="Top navigation"></header>
+
+      <main class="page">
+        <section id="hero" class="hero"></section>
+
+        <section class="dashboard" aria-label="Live dashboard">
+          <div class="dashboard-left">
+            <div id="metricCards" class="metrics-grid"></div>
+            <div id="recentAlerts" class="card card--alerts" aria-label="Recent alerts"></div>
+          </div>
+
+          <aside id="quickActions" class="dashboard-right" aria-label="Quick actions"></aside>
+        </section>
+      </main>
+    </div>
+
+    <footer class="footer">
+      <div class="container footer__inner">Canary Tokens Demo Dashboard (Front End Only)</div>
+    </footer>
+
+    <script type="module" src="./assets/js/pages/overview.js"></script>
+  </body>
+</html>
+

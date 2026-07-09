@@ -1,0 +1,26 @@
+{
+  "name": "canary-web",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3000 -H 0.0.0.0",
+    "dev:3001": "next dev -p 3001",
+    "build": "next build",
+    "start": "next start -p 3000",
+    "start:3001": "next start -p 3001"
+  },
+  "dependencies": {
+    "next": "latest",
+    "nodemailer": "^8.0.3",
+    "pdf-lib": "^1.17.1",
+    "qrcode": "^1.5.4",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/nodemailer": "^7.0.11",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "typescript": "latest"
+  }
+}
